@@ -1,0 +1,26 @@
+<svg viewBox="0 0 280 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M14 14H28C37.9411 14 46 22.0589 46 32C46 41.9411 37.9411 50 28 50H14V14Z"
+    stroke="#FFFFFF"
+    stroke-width="4.75"
+    stroke-linejoin="miter"
+  />
+  <path
+    d="M24 23L34 42L52 14"
+    stroke="#FFFFFF"
+    stroke-width="4.75"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <text
+    x="68"
+    y="37"
+    fill="#FFFFFF"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="2.4"
+  >
+    D V CONSULTANCY
+  </text>
+</svg>
